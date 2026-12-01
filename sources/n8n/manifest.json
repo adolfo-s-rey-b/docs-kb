@@ -8339,6 +8339,438 @@
       "last_hash": "b7c7337cbeb56529f1fc3ef500a125170f0b0b899eb5a0ce58e6b05aaec49ef3",
       "last_fetched": "2026-11-08T06:17:32.429449+00:00",
       "title": "Building community nodes | Nodes | n8n Docs"
+    },
+    "enterprise-hub": {
+      "url": "https://docs.n8n.io/enterprise-hub",
+      "last_hash": null,
+      "last_fetched": null,
+      "title": null
+    },
+    "deploy-host-n8n-install-options-install-with-helm": {
+      "url": "https://docs.n8n.io/deploy/host-n8n/install-options/install-with-helm",
+      "last_hash": null,
+      "last_fetched": null,
+      "title": null
+    },
+    "deploy-host-n8n-install-options-install-with-helm-upgrade-to-helm-chart-20": {
+      "url": "https://docs.n8n.io/deploy/host-n8n/install-options/install-with-helm/upgrade-to-helm-chart-20",
+      "last_hash": null,
+      "last_fetched": null,
+      "title": null
+    },
+    "deploy-host-n8n-install-options-use-a-cloud-provider-deploy-to-azure-with-terraform": {
+      "url": "https://docs.n8n.io/deploy/host-n8n/install-options/use-a-cloud-provider/deploy-to-azure-with-terraform",
+      "last_hash": null,
+      "last_fetched": null,
+      "title": null
+    },
+    "deploy-host-n8n-install-options-use-a-cloud-provider-deploy-to-gcp-with-terraform": {
+      "url": "https://docs.n8n.io/deploy/host-n8n/install-options/use-a-cloud-provider/deploy-to-gcp-with-terraform",
+      "last_hash": null,
+      "last_fetched": null,
+      "title": null
+    },
+    "deploy-host-n8n-install-options-production-requirements": {
+      "url": "https://docs.n8n.io/deploy/host-n8n/install-options/production-requirements",
+      "last_hash": null,
+      "last_fetched": null,
+      "title": null
+    },
+    "deploy-host-n8n-configure-n8n-expression-engines": {
+      "url": "https://docs.n8n.io/deploy/host-n8n/configure-n8n/expression-engines",
+      "last_hash": null,
+      "last_fetched": null,
+      "title": null
+    },
+    "deploy-host-n8n-configure-n8n-report-usage-from-air-gapped-instances": {
+      "url": "https://docs.n8n.io/deploy/host-n8n/configure-n8n/report-usage-from-air-gapped-instances",
+      "last_hash": null,
+      "last_fetched": null,
+      "title": null
+    },
+    "deploy-host-n8n-configure-n8n-security-security-checklist": {
+      "url": "https://docs.n8n.io/deploy/host-n8n/configure-n8n/security/security-checklist",
+      "last_hash": null,
+      "last_fetched": null,
+      "title": null
+    },
+    "deploy-host-n8n-keep-n8n-running-trace-executions-with-opentelemetry-set-up-tracing": {
+      "url": "https://docs.n8n.io/deploy/host-n8n/keep-n8n-running/trace-executions-with-opentelemetry/set-up-tracing",
+      "last_hash": null,
+      "last_fetched": null,
+      "title": null
+    },
+    "deploy-host-n8n-keep-n8n-running-trace-executions-with-opentelemetry-choose-which-spans-n8n-exports": {
+      "url": "https://docs.n8n.io/deploy/host-n8n/keep-n8n-running/trace-executions-with-opentelemetry/choose-which-spans-n8n-exports",
+      "last_hash": null,
+      "last_fetched": null,
+      "title": null
+    },
+    "deploy-host-n8n-keep-n8n-running-trace-executions-with-opentelemetry-propagate-trace-context": {
+      "url": "https://docs.n8n.io/deploy/host-n8n/keep-n8n-running/trace-executions-with-opentelemetry/propagate-trace-context",
+      "last_hash": null,
+      "last_fetched": null,
+      "title": null
+    },
+    "deploy-host-n8n-keep-n8n-running-trace-executions-with-opentelemetry-add-custom-span-attributes": {
+      "url": "https://docs.n8n.io/deploy/host-n8n/keep-n8n-running/trace-executions-with-opentelemetry/add-custom-span-attributes",
+      "last_hash": null,
+      "last_fetched": null,
+      "title": null
+    },
+    "deploy-host-n8n-keep-n8n-running-trace-executions-with-opentelemetry-span-reference": {
+      "url": "https://docs.n8n.io/deploy/host-n8n/keep-n8n-running/trace-executions-with-opentelemetry/span-reference",
+      "last_hash": null,
+      "last_fetched": null,
+      "title": null
+    },
+    "deploy-host-n8n-keep-n8n-running-trace-executions-with-opentelemetry-troubleshoot-tracing": {
+      "url": "https://docs.n8n.io/deploy/host-n8n/keep-n8n-running/trace-executions-with-opentelemetry/troubleshoot-tracing",
+      "last_hash": null,
+      "last_fetched": null,
+      "title": null
+    },
+    "build-manage-workflows-self-healing-workflows": {
+      "url": "https://docs.n8n.io/build/manage-workflows/self-healing-workflows",
+      "last_hash": null,
+      "last_fetched": null,
+      "title": null
+    },
+    "build-agentic-context-management-skills": {
+      "url": "https://docs.n8n.io/build/agentic-context-management/skills",
+      "last_hash": null,
+      "last_fetched": null,
+      "title": null
+    },
+    "integrations-builtin-app-nodes-n8n-nodes-langchain.custommodelendpoint": {
+      "url": "https://docs.n8n.io/integrations/builtin/app-nodes/n8n-nodes-langchain.custommodelendpoint",
+      "last_hash": null,
+      "last_fetched": null,
+      "title": null
+    },
+    "integrations-builtin-cluster-nodes-sub-nodes-n8n-nodes-langchain.lmchatcustomendpoint": {
+      "url": "https://docs.n8n.io/integrations/builtin/cluster-nodes/sub-nodes/n8n-nodes-langchain.lmchatcustomendpoint",
+      "last_hash": null,
+      "last_fetched": null,
+      "title": null
+    },
+    "integrations-builtin-credentials-custommodelendpoint": {
+      "url": "https://docs.n8n.io/integrations/builtin/credentials/custommodelendpoint",
+      "last_hash": null,
+      "last_fetched": null,
+      "title": null
+    },
+    "integrations-builtin-credentials-microsoftworkiq": {
+      "url": "https://docs.n8n.io/integrations/builtin/credentials/microsoftworkiq",
+      "last_hash": null,
+      "last_fetched": null,
+      "title": null
+    },
+    "connect-n8n-api-rate-limits": {
+      "url": "https://docs.n8n.io/connect/n8n-api/rate-limits",
+      "last_hash": null,
+      "last_fetched": null,
+      "title": null
+    },
+    "connect-n8n-api-access-and-organization": {
+      "url": "https://docs.n8n.io/connect/n8n-api/access-and-organization",
+      "last_hash": null,
+      "last_fetched": null,
+      "title": null
+    },
+    "connect-n8n-api-access-and-organization-projects": {
+      "url": "https://docs.n8n.io/connect/n8n-api/access-and-organization/projects",
+      "last_hash": null,
+      "last_fetched": null,
+      "title": null
+    },
+    "connect-n8n-api-access-and-organization-roles": {
+      "url": "https://docs.n8n.io/connect/n8n-api/access-and-organization/roles",
+      "last_hash": null,
+      "last_fetched": null,
+      "title": null
+    },
+    "connect-n8n-api-access-and-organization-role-mapping-rules": {
+      "url": "https://docs.n8n.io/connect/n8n-api/access-and-organization/role-mapping-rules",
+      "last_hash": null,
+      "last_fetched": null,
+      "title": null
+    },
+    "connect-n8n-api-access-and-organization-users": {
+      "url": "https://docs.n8n.io/connect/n8n-api/access-and-organization/users",
+      "last_hash": null,
+      "last_fetched": null,
+      "title": null
+    },
+    "connect-n8n-api-build-and-run": {
+      "url": "https://docs.n8n.io/connect/n8n-api/build-and-run",
+      "last_hash": null,
+      "last_fetched": null,
+      "title": null
+    },
+    "connect-n8n-api-build-and-run-agents": {
+      "url": "https://docs.n8n.io/connect/n8n-api/build-and-run/agents",
+      "last_hash": null,
+      "last_fetched": null,
+      "title": null
+    },
+    "connect-n8n-api-build-and-run-ai-preferences": {
+      "url": "https://docs.n8n.io/connect/n8n-api/build-and-run/ai-preferences",
+      "last_hash": null,
+      "last_fetched": null,
+      "title": null
+    },
+    "connect-n8n-api-build-and-run-credentials": {
+      "url": "https://docs.n8n.io/connect/n8n-api/build-and-run/credentials",
+      "last_hash": null,
+      "last_fetched": null,
+      "title": null
+    },
+    "connect-n8n-api-build-and-run-data-tables": {
+      "url": "https://docs.n8n.io/connect/n8n-api/build-and-run/data-tables",
+      "last_hash": null,
+      "last_fetched": null,
+      "title": null
+    },
+    "connect-n8n-api-build-and-run-evaluations": {
+      "url": "https://docs.n8n.io/connect/n8n-api/build-and-run/evaluations",
+      "last_hash": null,
+      "last_fetched": null,
+      "title": null
+    },
+    "connect-n8n-api-build-and-run-executions": {
+      "url": "https://docs.n8n.io/connect/n8n-api/build-and-run/executions",
+      "last_hash": null,
+      "last_fetched": null,
+      "title": null
+    },
+    "connect-n8n-api-build-and-run-folders": {
+      "url": "https://docs.n8n.io/connect/n8n-api/build-and-run/folders",
+      "last_hash": null,
+      "last_fetched": null,
+      "title": null
+    },
+    "connect-n8n-api-build-and-run-tags": {
+      "url": "https://docs.n8n.io/connect/n8n-api/build-and-run/tags",
+      "last_hash": null,
+      "last_fetched": null,
+      "title": null
+    },
+    "connect-n8n-api-build-and-run-variables": {
+      "url": "https://docs.n8n.io/connect/n8n-api/build-and-run/variables",
+      "last_hash": null,
+      "last_fetched": null,
+      "title": null
+    },
+    "connect-n8n-api-build-and-run-workflows": {
+      "url": "https://docs.n8n.io/connect/n8n-api/build-and-run/workflows",
+      "last_hash": null,
+      "last_fetched": null,
+      "title": null
+    },
+    "connect-n8n-api-instance-operations": {
+      "url": "https://docs.n8n.io/connect/n8n-api/instance-operations",
+      "last_hash": null,
+      "last_fetched": null,
+      "title": null
+    },
+    "connect-n8n-api-instance-operations-audit": {
+      "url": "https://docs.n8n.io/connect/n8n-api/instance-operations/audit",
+      "last_hash": null,
+      "last_fetched": null,
+      "title": null
+    },
+    "connect-n8n-api-instance-operations-community-packages": {
+      "url": "https://docs.n8n.io/connect/n8n-api/instance-operations/community-packages",
+      "last_hash": null,
+      "last_fetched": null,
+      "title": null
+    },
+    "connect-n8n-api-instance-operations-discover": {
+      "url": "https://docs.n8n.io/connect/n8n-api/instance-operations/discover",
+      "last_hash": null,
+      "last_fetched": null,
+      "title": null
+    },
+    "connect-n8n-api-instance-operations-insights": {
+      "url": "https://docs.n8n.io/connect/n8n-api/instance-operations/insights",
+      "last_hash": null,
+      "last_fetched": null,
+      "title": null
+    },
+    "connect-n8n-api-instance-operations-n8n-packages": {
+      "url": "https://docs.n8n.io/connect/n8n-api/instance-operations/n8n-packages",
+      "last_hash": null,
+      "last_fetched": null,
+      "title": null
+    },
+    "connect-n8n-api-instance-operations-promotions": {
+      "url": "https://docs.n8n.io/connect/n8n-api/instance-operations/promotions",
+      "last_hash": null,
+      "last_fetched": null,
+      "title": null
+    },
+    "connect-n8n-api-instance-operations-source-control": {
+      "url": "https://docs.n8n.io/connect/n8n-api/instance-operations/source-control",
+      "last_hash": null,
+      "last_fetched": null,
+      "title": null
+    },
+    "connect-n8n-api-instance-settings": {
+      "url": "https://docs.n8n.io/connect/n8n-api/instance-settings",
+      "last_hash": null,
+      "last_fetched": null,
+      "title": null
+    },
+    "connect-n8n-api-instance-settings-credential-type-policy": {
+      "url": "https://docs.n8n.io/connect/n8n-api/instance-settings/credential-type-policy",
+      "last_hash": null,
+      "last_fetched": null,
+      "title": null
+    },
+    "connect-n8n-api-instance-settings-log-streaming": {
+      "url": "https://docs.n8n.io/connect/n8n-api/instance-settings/log-streaming",
+      "last_hash": null,
+      "last_fetched": null,
+      "title": null
+    },
+    "connect-n8n-api-instance-settings-node-type-policy": {
+      "url": "https://docs.n8n.io/connect/n8n-api/instance-settings/node-type-policy",
+      "last_hash": null,
+      "last_fetched": null,
+      "title": null
+    },
+    "connect-n8n-api-instance-settings-security-policy": {
+      "url": "https://docs.n8n.io/connect/n8n-api/instance-settings/security-policy",
+      "last_hash": null,
+      "last_fetched": null,
+      "title": null
+    },
+    "connect-n8n-api-instance-settings-settings-ldap": {
+      "url": "https://docs.n8n.io/connect/n8n-api/instance-settings/settings-ldap",
+      "last_hash": null,
+      "last_fetched": null,
+      "title": null
+    },
+    "connect-n8n-api-instance-settings-settings-otel": {
+      "url": "https://docs.n8n.io/connect/n8n-api/instance-settings/settings-otel",
+      "last_hash": null,
+      "last_fetched": null,
+      "title": null
+    },
+    "connect-n8n-api-instance-settings-settings-rate-limits": {
+      "url": "https://docs.n8n.io/connect/n8n-api/instance-settings/settings-rate-limits",
+      "last_hash": null,
+      "last_fetched": null,
+      "title": null
+    },
+    "connect-n8n-api-instance-settings-settings-sso-oidc": {
+      "url": "https://docs.n8n.io/connect/n8n-api/instance-settings/settings-sso-oidc",
+      "last_hash": null,
+      "last_fetched": null,
+      "title": null
+    },
+    "connect-n8n-api-instance-settings-settings-sso-saml": {
+      "url": "https://docs.n8n.io/connect/n8n-api/instance-settings/settings-sso-saml",
+      "last_hash": null,
+      "last_fetched": null,
+      "title": null
+    },
+    "connect-workflow-sdk": {
+      "url": "https://docs.n8n.io/connect/workflow-sdk",
+      "last_hash": null,
+      "last_fetched": null,
+      "title": null
+    },
+    "connect-workflow-sdk-quickstart": {
+      "url": "https://docs.n8n.io/connect/workflow-sdk/quickstart",
+      "last_hash": null,
+      "last_fetched": null,
+      "title": null
+    },
+    "connect-workflow-sdk-build-with-ai": {
+      "url": "https://docs.n8n.io/connect/workflow-sdk/build-with-ai",
+      "last_hash": null,
+      "last_fetched": null,
+      "title": null
+    },
+    "administer-understand-feature-availability": {
+      "url": "https://docs.n8n.io/administer/understand-feature-availability",
+      "last_hash": null,
+      "last_fetched": null,
+      "title": null
+    },
+    "administer-manage-users-and-access-manage-users": {
+      "url": "https://docs.n8n.io/administer/manage-users-and-access/manage-users",
+      "last_hash": null,
+      "last_fetched": null,
+      "title": null
+    },
+    "administer-manage-users-and-access-manage-users-set-up-user-management": {
+      "url": "https://docs.n8n.io/administer/manage-users-and-access/manage-users/set-up-user-management",
+      "last_hash": null,
+      "last_fetched": null,
+      "title": null
+    },
+    "administer-manage-users-and-access-manage-users-add-and-remove-users": {
+      "url": "https://docs.n8n.io/administer/manage-users-and-access/manage-users/add-and-remove-users",
+      "last_hash": null,
+      "last_fetched": null,
+      "title": null
+    },
+    "administer-manage-users-and-access-organize-work-in-projects": {
+      "url": "https://docs.n8n.io/administer/manage-users-and-access/organize-work-in-projects",
+      "last_hash": null,
+      "last_fetched": null,
+      "title": null
+    },
+    "administer-manage-users-and-access-organize-work-in-projects-create-and-manage-projects": {
+      "url": "https://docs.n8n.io/administer/manage-users-and-access/organize-work-in-projects/create-and-manage-projects",
+      "last_hash": null,
+      "last_fetched": null,
+      "title": null
+    },
+    "administer-manage-users-and-access-organize-work-in-projects-move-workflows-and-credentials": {
+      "url": "https://docs.n8n.io/administer/manage-users-and-access/organize-work-in-projects/move-workflows-and-credentials",
+      "last_hash": null,
+      "last_fetched": null,
+      "title": null
+    },
+    "administer-manage-users-and-access-set-permissions-and-roles-rbac-understand-instance-roles": {
+      "url": "https://docs.n8n.io/administer/manage-users-and-access/set-permissions-and-roles-rbac/understand-instance-roles",
+      "last_hash": null,
+      "last_fetched": null,
+      "title": null
+    },
+    "administer-manage-users-and-access-set-permissions-and-roles-rbac-understand-project-roles": {
+      "url": "https://docs.n8n.io/administer/manage-users-and-access/set-permissions-and-roles-rbac/understand-project-roles",
+      "last_hash": null,
+      "last_fetched": null,
+      "title": null
+    },
+    "administer-manage-users-and-access-set-permissions-and-roles-rbac-create-custom-instance-roles": {
+      "url": "https://docs.n8n.io/administer/manage-users-and-access/set-permissions-and-roles-rbac/create-custom-instance-roles",
+      "last_hash": null,
+      "last_fetched": null,
+      "title": null
+    },
+    "administer-manage-users-and-access-set-permissions-and-roles-rbac-create-custom-project-roles": {
+      "url": "https://docs.n8n.io/administer/manage-users-and-access/set-permissions-and-roles-rbac/create-custom-project-roles",
+      "last_hash": null,
+      "last_fetched": null,
+      "title": null
+    },
+    "administer-manage-users-and-access-verify-user-identity-provision-users-with-scim": {
+      "url": "https://docs.n8n.io/administer/manage-users-and-access/verify-user-identity/provision-users-with-scim",
+      "last_hash": null,
+      "last_fetched": null,
+      "title": null
+    },
+    "administer-manage-credentials-automatic-oauth-client-registration": {
+      "url": "https://docs.n8n.io/administer/manage-credentials/automatic-oauth-client-registration",
+      "last_hash": null,
+      "last_fetched": null,
+      "title": null
     }
   },
   "detected_version": null,

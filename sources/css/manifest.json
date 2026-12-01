@@ -7721,6 +7721,48 @@
       "last_hash": "68770e76b038afa627186ed6cf33e6204707c13ae7b026b20efec183122eb3d0",
       "last_fetched": "2026-11-08T05:33:54.752605+00:00",
       "title": "CSS Tutorials - CSS | MDN"
+    },
+    "Guides-Gaps-Overview": {
+      "url": "https://developer.mozilla.org/en-US/docs/Web/CSS/Guides/Gaps/Overview",
+      "last_hash": null,
+      "last_fetched": null,
+      "title": null
+    },
+    "Guides-Gaps-Rule_insets": {
+      "url": "https://developer.mozilla.org/en-US/docs/Web/CSS/Guides/Gaps/Rule_insets",
+      "last_hash": null,
+      "last_fetched": null,
+      "title": null
+    },
+    "Reference-Properties-hyphenate-limit-lines": {
+      "url": "https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Properties/hyphenate-limit-lines",
+      "last_hash": null,
+      "last_fetched": null,
+      "title": null
+    },
+    "Reference-Properties-text-autospace-size": {
+      "url": "https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Properties/text-autospace-size",
+      "last_hash": null,
+      "last_fetched": null,
+      "title": null
+    },
+    "Reference-Properties-wrap-inside": {
+      "url": "https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Properties/wrap-inside",
+      "last_hash": null,
+      "last_fetched": null,
+      "title": null
+    },
+    "Reference-Values-random-item": {
+      "url": "https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Values/random-item",
+      "last_hash": null,
+      "last_fetched": null,
+      "title": null
+    },
+    "Reference-Values-random-key": {
+      "url": "https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Values/random-key",
+      "last_hash": null,
+      "last_fetched": null,
+      "title": null
     }
   },
   "detected_version": null,

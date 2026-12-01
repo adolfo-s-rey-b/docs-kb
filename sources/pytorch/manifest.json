@@ -20939,6 +20939,18 @@
       "last_hash": "2cada130292671b503b88f114303d2ea9986c9ed283987aaa3057d113c8ea9c1",
       "last_fetched": "2026-11-08T06:50:04.239099+00:00",
       "title": " — PyTorch 2.15 documentation"
+    },
+    "genindex": {
+      "url": "https://docs.pytorch.org/docs/stable/genindex.html",
+      "last_hash": null,
+      "last_fetched": null,
+      "title": null
+    },
+    "search": {
+      "url": "https://docs.pytorch.org/docs/stable/search.html",
+      "last_hash": null,
+      "last_fetched": null,
+      "title": null
     }
   },
   "detected_version": "2.15",

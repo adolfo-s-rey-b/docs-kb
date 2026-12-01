@@ -8045,6 +8045,30 @@
       "last_hash": "43b68a26bef150ab8535b4ba1044a68ac4e9004fabccdaf2ecc5d15bdb0089b2",
       "last_fetched": "2026-11-08T05:47:37.944447+00:00",
       "title": "Trailing commas - JavaScript | MDN"
+    },
+    "Guide-Representing_dates_times-Cookbook": {
+      "url": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Representing_dates_times/Cookbook",
+      "last_hash": null,
+      "last_fetched": null,
+      "title": null
+    },
+    "Reference-Global_Objects-Intl-Locale-firstDayOfWeek": {
+      "url": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Intl/Locale/firstDayOfWeek",
+      "last_hash": null,
+      "last_fetched": null,
+      "title": null
+    },
+    "Reference-Operators-Array_initializer": {
+      "url": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/Array_initializer",
+      "last_hash": null,
+      "last_fetched": null,
+      "title": null
+    },
+    "Reference-Operators-Function_call": {
+      "url": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/Function_call",
+      "last_hash": null,
+      "last_fetched": null,
+      "title": null
     }
   },
   "detected_version": null,

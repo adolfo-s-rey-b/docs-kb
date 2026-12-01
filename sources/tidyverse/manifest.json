@@ -1109,6 +1109,12 @@
       "last_hash": "2efb30dd66284f28911d2eab3b7bafd2356b18e4479193b348dfdee716fd236c",
       "last_fetched": "2026-11-08T05:03:02.832787+00:00",
       "title": "Tidyverse packages"
+    },
+    "index": {
+      "url": "https://www.tidyverse.org/",
+      "last_hash": null,
+      "last_fetched": null,
+      "title": null
     }
   },
   "detected_version": null,
